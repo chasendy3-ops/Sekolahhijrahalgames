@@ -1,0 +1,752 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>Sekolah Al Hijrah — Petualangan Ilmu & Ibadah</title>
+<link rel="stylesheet" href="css/01-utama.css">
+<link rel="stylesheet" href="css/02-pakaian.css">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<audio id="runSoundAudio" preload="auto" loop src="assets/audio/runSoundAudio.mp3"></audio>
+<audio id="busEngineAudio" preload="auto" loop src="assets/audio/busEngineAudio.mp3"></audio>
+<audio id="doorSoundAudio" preload="auto" src="assets/audio/doorSoundAudio.mp3"></audio>
+<audio id="doaMakanAudio" preload="auto" src="assets/audio/doaMakanAudio.mp3"></audio>
+<audio id="hadrohAudio1" preload="auto" loop></audio>
+<script src="js/audio-hadroh.js"></script>
+<div id="doaMakanSubtitle" aria-live="polite">الْحَمْدُ لِلَّهِ الَّذِي أَطْعَمَنَا وَسَقَانَا وَجَعَلَنَا مِنَ الْمُسْلِمِينَ</div>
+
+<div id="loader"><div class="ld-stars"></div><div class="ld-cloud c1"></div><div class="ld-cloud c2"></div><span class="ld-bird b1">🕊️</span><span class="ld-bird b2">🕊️</span><div class="ld-logo">☪</div><h1>SEKOLAH AL HIJRAH</h1><div class="ld-ar">مدرسة الهجرة الإسلامية</div><div class="ld-sub">Petualangan Ilmu &amp; Ibadah</div><div class="ld-scene"><svg viewBox="0 0 1200 260" preserveAspectRatio="xMidYMax slice" xmlns="http://www.w3.org/2000/svg"><path d="M0 205 Q150 150 320 196 T640 186 T960 192 T1200 170 V260 H0Z" fill="#a14577" opacity=".55"/><path d="M0 224 Q200 186 420 220 T820 214 T1200 206 V260 H0Z" fill="#5d2a63" opacity=".8"/><g fill="#2a1238"><rect x="60" y="176" width="280" height="62"/><rect x="48" y="166" width="304" height="14"/><rect x="150" y="150" width="100" height="20"/><path d="M146 150 L200 126 L254 150Z"/><rect x="436" y="120" width="24" height="118"/><path d="M432 120 H464 L448 94Z"/><rect x="440" y="104" width="16" height="6"/><circle cx="448" cy="86" r="6"/><rect x="830" y="120" width="24" height="118"/><path d="M826 120 H858 L842 94Z"/><rect x="834" y="104" width="16" height="6"/><circle cx="842" cy="86" r="6"/><rect x="500" y="170" width="290" height="68"/><path d="M520 170 Q645 60 770 170Z"/><rect x="612" y="70" width="14" height="22"/><path d="M609 70 Q619 44 629 70Z"/><rect x="878" y="190" width="70" height="48"/><path d="M866 192 L913 160 L960 192Z"/><rect x="990" y="196" width="60" height="42"/><path d="M980 198 L1020 170 L1060 198Z"/><rect x="1100" y="214" width="6" height="26"/><rect x="1150" y="214" width="6" height="26"/><path d="M1086 214 L1128 190 L1170 214Z"/></g><g fill="#2a1238"><g transform="translate(380 240) scale(1)" stroke="#2a1238" fill="none" stroke-linecap="round"><path d="M0 0 Q5 -45 -2 -92" stroke-width="6"/><path d="M-2 -92 Q-30 -108 -52 -82 M-2 -92 Q28 -110 54 -84 M-2 -92 Q-22 -124 -42 -120 M-2 -92 Q24 -126 46 -118 M-2 -92 Q-4 -118 4 -132" stroke-width="4.5"/></g><g transform="translate(930 240) scale(0.9)" stroke="#2a1238" fill="none" stroke-linecap="round"><path d="M0 0 Q5 -45 -2 -92" stroke-width="6"/><path d="M-2 -92 Q-30 -108 -52 -82 M-2 -92 Q28 -110 54 -84 M-2 -92 Q-22 -124 -42 -120 M-2 -92 Q24 -126 46 -118 M-2 -92 Q-4 -118 4 -132" stroke-width="4.5"/></g><g transform="translate(40 240) scale(0.8)" stroke="#2a1238" fill="none" stroke-linecap="round"><path d="M0 0 Q5 -45 -2 -92" stroke-width="6"/><path d="M-2 -92 Q-30 -108 -52 -82 M-2 -92 Q28 -110 54 -84 M-2 -92 Q-22 -124 -42 -120 M-2 -92 Q24 -126 46 -118 M-2 -92 Q-4 -118 4 -132" stroke-width="4.5"/></g><g transform="translate(1180 240) scale(0.85)" stroke="#2a1238" fill="none" stroke-linecap="round"><path d="M0 0 Q5 -45 -2 -92" stroke-width="6"/><path d="M-2 -92 Q-30 -108 -52 -82 M-2 -92 Q28 -110 54 -84 M-2 -92 Q-22 -124 -42 -120 M-2 -92 Q24 -126 46 -118 M-2 -92 Q-4 -118 4 -132" stroke-width="4.5"/></g><g transform="translate(800 240) scale(0.7)" stroke="#2a1238" fill="none" stroke-linecap="round"><path d="M0 0 Q5 -45 -2 -92" stroke-width="6"/><path d="M-2 -92 Q-30 -108 -52 -82 M-2 -92 Q28 -110 54 -84 M-2 -92 Q-22 -124 -42 -120 M-2 -92 Q24 -126 46 -118 M-2 -92 Q-4 -118 4 -132" stroke-width="4.5"/></g></g><g fill="#ffd36e" opacity=".92"><path d="M545 232 v-22 a7 7 0 0 1 14 0 v22z"/><path d="M585 232 v-22 a7 7 0 0 1 14 0 v22z"/><path d="M625 232 v-22 a7 7 0 0 1 14 0 v22z"/><path d="M665 232 v-22 a7 7 0 0 1 14 0 v22z"/><path d="M705 232 v-22 a7 7 0 0 1 14 0 v22z"/><path d="M745 232 v-22 a7 7 0 0 1 14 0 v22z"/><rect x="96" y="196" width="12" height="18" rx="2"/><rect x="140" y="196" width="12" height="18" rx="2"/><rect x="184" y="196" width="12" height="18" rx="2"/><rect x="228" y="196" width="12" height="18" rx="2"/><rect x="272" y="196" width="12" height="18" rx="2"/><circle cx="619" cy="62" r="3"/></g><g fill="#ffd36e"><path d="M619 40 a8 8 0 1 0 6 12 a6.5 6.5 0 1 1 -6 -12z"/></g><text x="200" y="171" font-family="Arial,sans-serif" font-weight="900" font-size="15" text-anchor="middle" fill="#ffe6a0">SEKOLAH AL HIJRAH</text><path d="M0 244 Q300 232 600 240 T1200 236 V260 H0Z" fill="#1c0c27"/></svg><div class="ld-road"></div><div class="ld-bus">🚌</div></div><div class="ld-panel"><div class="ld-pct" id="loadPct">0%</div><div class="loadbar"><div id="loadbarFill"></div></div><div class="ld-tip" id="loadTip">Menyiapkan sekolah…</div></div></div>
+
+<div id="startMenu">
+  <button id="creditBtn" type="button" onclick="document.getElementById('creditScreen').classList.add('show')">🎬 CREDIT SCREEN</button>
+  <div class="sm-sun"></div><span class="sm-bird">🕊️</span><span class="sm-bird b2">🕊️</span><div class="sm-scene"><svg viewBox="0 0 1200 260" preserveAspectRatio="xMidYMax slice" xmlns="http://www.w3.org/2000/svg"><path d="M0 205 Q150 150 320 196 T640 186 T960 192 T1200 170 V260 H0Z" fill="#a14577" opacity=".55"/><path d="M0 224 Q200 186 420 220 T820 214 T1200 206 V260 H0Z" fill="#5d2a63" opacity=".8"/><g fill="#2a1238"><rect x="60" y="176" width="280" height="62"/><rect x="48" y="166" width="304" height="14"/><rect x="150" y="150" width="100" height="20"/><path d="M146 150 L200 126 L254 150Z"/><rect x="436" y="120" width="24" height="118"/><path d="M432 120 H464 L448 94Z"/><rect x="440" y="104" width="16" height="6"/><circle cx="448" cy="86" r="6"/><rect x="830" y="120" width="24" height="118"/><path d="M826 120 H858 L842 94Z"/><rect x="834" y="104" width="16" height="6"/><circle cx="842" cy="86" r="6"/><rect x="500" y="170" width="290" height="68"/><path d="M520 170 Q645 60 770 170Z"/><rect x="612" y="70" width="14" height="22"/><path d="M609 70 Q619 44 629 70Z"/><rect x="878" y="190" width="70" height="48"/><path d="M866 192 L913 160 L960 192Z"/><rect x="990" y="196" width="60" height="42"/><path d="M980 198 L1020 170 L1060 198Z"/><rect x="1100" y="214" width="6" height="26"/><rect x="1150" y="214" width="6" height="26"/><path d="M1086 214 L1128 190 L1170 214Z"/></g><g fill="#2a1238"><g transform="translate(380 240) scale(1)" stroke="#2a1238" fill="none" stroke-linecap="round"><path d="M0 0 Q5 -45 -2 -92" stroke-width="6"/><path d="M-2 -92 Q-30 -108 -52 -82 M-2 -92 Q28 -110 54 -84 M-2 -92 Q-22 -124 -42 -120 M-2 -92 Q24 -126 46 -118 M-2 -92 Q-4 -118 4 -132" stroke-width="4.5"/></g><g transform="translate(930 240) scale(0.9)" stroke="#2a1238" fill="none" stroke-linecap="round"><path d="M0 0 Q5 -45 -2 -92" stroke-width="6"/><path d="M-2 -92 Q-30 -108 -52 -82 M-2 -92 Q28 -110 54 -84 M-2 -92 Q-22 -124 -42 -120 M-2 -92 Q24 -126 46 -118 M-2 -92 Q-4 -118 4 -132" stroke-width="4.5"/></g><g transform="translate(40 240) scale(0.8)" stroke="#2a1238" fill="none" stroke-linecap="round"><path d="M0 0 Q5 -45 -2 -92" stroke-width="6"/><path d="M-2 -92 Q-30 -108 -52 -82 M-2 -92 Q28 -110 54 -84 M-2 -92 Q-22 -124 -42 -120 M-2 -92 Q24 -126 46 -118 M-2 -92 Q-4 -118 4 -132" stroke-width="4.5"/></g><g transform="translate(1180 240) scale(0.85)" stroke="#2a1238" fill="none" stroke-linecap="round"><path d="M0 0 Q5 -45 -2 -92" stroke-width="6"/><path d="M-2 -92 Q-30 -108 -52 -82 M-2 -92 Q28 -110 54 -84 M-2 -92 Q-22 -124 -42 -120 M-2 -92 Q24 -126 46 -118 M-2 -92 Q-4 -118 4 -132" stroke-width="4.5"/></g><g transform="translate(800 240) scale(0.7)" stroke="#2a1238" fill="none" stroke-linecap="round"><path d="M0 0 Q5 -45 -2 -92" stroke-width="6"/><path d="M-2 -92 Q-30 -108 -52 -82 M-2 -92 Q28 -110 54 -84 M-2 -92 Q-22 -124 -42 -120 M-2 -92 Q24 -126 46 -118 M-2 -92 Q-4 -118 4 -132" stroke-width="4.5"/></g></g><g fill="#ffd36e" opacity=".92"><path d="M545 232 v-22 a7 7 0 0 1 14 0 v22z"/><path d="M585 232 v-22 a7 7 0 0 1 14 0 v22z"/><path d="M625 232 v-22 a7 7 0 0 1 14 0 v22z"/><path d="M665 232 v-22 a7 7 0 0 1 14 0 v22z"/><path d="M705 232 v-22 a7 7 0 0 1 14 0 v22z"/><path d="M745 232 v-22 a7 7 0 0 1 14 0 v22z"/><rect x="96" y="196" width="12" height="18" rx="2"/><rect x="140" y="196" width="12" height="18" rx="2"/><rect x="184" y="196" width="12" height="18" rx="2"/><rect x="228" y="196" width="12" height="18" rx="2"/><rect x="272" y="196" width="12" height="18" rx="2"/><circle cx="619" cy="62" r="3"/></g><g fill="#ffd36e"><path d="M619 40 a8 8 0 1 0 6 12 a6.5 6.5 0 1 1 -6 -12z"/></g><text x="200" y="171" font-family="Arial,sans-serif" font-weight="900" font-size="15" text-anchor="middle" fill="#ffe6a0">SEKOLAH AL HIJRAH</text><path d="M0 244 Q300 232 600 240 T1200 236 V260 H0Z" fill="#1c0c27"/></svg></div>
+  <div id="loginBadge"><div class="lb-av">P</div><div class="lb-tx"><div class="lb-lbl"><i></i>LOGIN SEBAGAI</div><div class="lb-name">Pemain</div></div></div>
+  <div class="account-card" id="accountCard" onclick="Game.copyAccountId()">
+    <div class="ac-label">ID AKUN KAMU</div>
+    <div class="ac-num" id="accountCardNum">------</div>
+    <div class="ac-copy">📋 Ketuk untuk salin</div>
+  </div>
+  <h1>SEKOLAH AL HIJRAH</h1>
+  <div class="sm-ar">مدرسة الهجرة الإسلامية</div>
+  <div class="sub">Petualangan Ilmu & Ibadah</div>
+  <div class="startbtns" id="mainBtns">
+    <button class="sbtn blue" type="button" onclick="Game.mainAngkot()">🚐 MAIN ANGKOT SIMULATOR</button>
+    <button class="sbtn gold" onclick="Game.openAuth('login')">🔑 MASUK / LOGIN</button>
+    <button class="sbtn blue" onclick="Game.openAuth('register')">📝 DAFTAR AKUN BARU</button>
+    <button class="sbtn pink" onclick="Game.editNickname()">✏️ ATUR NAMA PANGGILAN</button>
+    <button class="sbtn" style="background:#168447;border-color:#4ade80" onclick="Game.joinPublicServer()">🌐 JOIN SERVER PUBLIC</button>
+    <button class="sbtn dark" style="background:#d92323;border-color:#ff6666" onclick="window.open('https://www.youtube.com/@SendyHost','_blank','noopener')">▶️ YOUTUBE — SendyYT</button>
+    <button class="sbtn dark" onclick="Game.showHowTo()">❓ CARA BERMAIN</button>
+    <button class="sbtn gold" onclick="Game.openAdminLogin()">🛡️ LOGIN AKUN ADMIN</button>
+    <button class="sbtn" style="background:linear-gradient(90deg,#6d28d9,#a78bfa);border-color:#c4b5fd" onclick="Game.openVipLogin()">⭐ LOGIN VIP</button>
+  </div>
+</div>
+
+<button id="menuChatBtn" onclick="Game.openFriendChat()">
+  <span class="mc-icon">💬</span>
+  <span class="mc-lbl">CHAT</span>
+</button>
+
+<div id="authPanel">
+  <div class="auth-box">
+    <h2 id="authTitle">MASUK</h2>
+    <div class="tabs">
+      <button id="tabLogin" class="active" onclick="Game.switchAuth('login')">LOGIN</button>
+      <button id="tabReg" onclick="Game.switchAuth('register')">DAFTAR</button>
+    </div>
+    <div id="authFields"></div>
+    <div class="err" id="authErr"></div>
+    <button class="mbtn gold" id="authSubmit" onclick="Game.submitAuth()">MASUK</button>
+    <div class="auth-divider"><span>ATAU</span></div>
+    <button class="mbtn google-login-btn" id="googleLoginBtn" onclick="Game.loginWithGoogle()"><span class="google-g">G</span> LANJUTKAN DENGAN GOOGLE</button>
+    <div class="toggle-txt" onclick="Game.closeAuth()">← Kembali ke Menu</div>
+  </div>
+</div>
+
+<div id="adminPanel" aria-modal="true" role="dialog">
+  <div class="admin-box">
+    <h2>🛡️ LOGIN AKUN ADMIN</h2>
+    <div id="adminLoginForm">
+      <p style="text-align:center;font-size:12px;color:#9fd6ff">Masuk memakai akun Firebase Admin yang sudah terdaftar.</p>
+      <input id="adminEmail" type="email" autocomplete="username" placeholder="Email admin">
+      <input id="adminPassword" type="password" autocomplete="current-password" placeholder="Password admin">
+      <div id="adminErr" style="min-height:18px;color:#ff8c8c;font-size:12px;text-align:center"></div>
+      <button class="mbtn gold" id="adminLoginSubmit" onclick="Game.submitAdminLogin()">MASUK SEBAGAI ADMIN</button>
+    </div>
+    <div id="adminDashboard" style="display:none">
+      <div style="color:#7cf0b0;text-align:center;font-weight:bold" id="adminWelcome">Admin terautentikasi</div>
+      <div class="admin-note"><b>Panel Developer / Kepala Sekolah</b><br>Login Firebase berhasil. Daftar akun di bawah hanya untuk pemantauan. Give money, ban, VIP, dan bangunan permanen harus diotorisasi melalui Firebase Security Rules atau backend tepercaya agar tidak bisa dipalsukan dari browser pemain.</div>
+      <button class="mbtn red" onclick="Game.adminEnterPublicGame();Game.closeAdminPanel()">🎮 MASUK KE SERVER PUBLIC</button>
+      <button class="mbtn cyan" onclick="Game.adminRefreshAccounts()">🔄 MUAT ULANG DAFTAR AKUN</button>
+      <div class="admin-note" style="margin-top:10px"><b>⭐ JADI VIP LEWAT ID AKUN GAME</b><br>Masukkan ID Game 6 digit milik pemain. Status VIP akan disimpan ke akun dan pemberitahuan dikirim ke Notifikasi MABAR Online.</div>
+      <input id="adminVipAccountId" inputmode="numeric" maxlength="6" pattern="[0-9]{6}" placeholder="Masukkan ID Akun Game (6 digit)" style="width:100%;box-sizing:border-box;padding:13px;border-radius:10px;border:1px solid #b99b38;background:#172b39;color:#fff;font-size:16px;margin:6px 0">
+      <button class="mbtn gold" onclick="Game.adminGrantVipByAccountId()">⭐ JADIKAN VIP VIA ID AKUN</button>
+      <div id="adminVipIdStatus" style="font-size:12px;color:#9fd6ff;min-height:18px;text-align:center"></div>
+      <div id="adminAccountsList" style="max-height:360px;overflow:auto;margin-top:8px"></div>
+      <h3 style="color:#ffd700;font-size:14px;margin:14px 0 5px">⭐ SISTEM VIP</h3>
+      <div class="admin-note">Rencana fitur VIP: bangunan kelas pribadi, peran guru di server publik, dan chat khusus developer. Status VIP belum diberikan otomatis; perlu aturan keamanan server agar hak VIP tetap sah saat pemain berganti perangkat.</div>
+    </div>
+    <button class="mbtn alt" onclick="Game.closeAdminPanel()">TUTUP / KEMBALI</button>
+  </div>
+</div>
+<div id="vipPanel" aria-modal="true" role="dialog">
+  <div class="vip-box">
+    <h2>⭐ LOGIN AKUN VIP</h2>
+    <div id="vipLoginForm">
+      <p style="font-size:12px;color:#ddd;line-height:1.5">Masuk memakai akun yang sudah diberi status VIP oleh Developer.</p>
+      <input id="vipEmail" type="email" autocomplete="username" placeholder="Email akun VIP">
+      <input id="vipPassword" type="password" autocomplete="current-password" placeholder="Password">
+      <div id="vipErr" style="min-height:18px;color:#fca5a5;font-size:12px;text-align:center"></div>
+      <button class="mbtn" style="background:linear-gradient(90deg,#6d28d9,#a78bfa)" onclick="Game.submitVipLogin()">MASUK SEBAGAI VIP</button>
+    </div>
+    <div id="vipDashboard" style="display:none">
+      <div id="vipWelcome" style="text-align:center;color:#c4b5fd;font-weight:bold"></div>
+      <div class="admin-note">Fitur VIP: mode guru di Server Public, permintaan kelas pribadi, dan chat Developer. Ketersediaan lintas perangkat memerlukan aturan database/backend.</div>
+      <button class="mbtn" onclick="Game.vipToggleTeacher()">🎓 AKTIFKAN / NONAKTIFKAN MODE GURU</button>
+      <button class="mbtn cyan" onclick="Game.vipPlaceClassAtPlayer()">🏫 TEMPATKAN KELAS DI POSISI SAYA</button>
+      <button class="mbtn" style="background:#7c3aed" onclick="Game.vipChatDeveloper()">💬 CHAT DEVELOPER</button>
+    </div>
+    <button class="mbtn alt" onclick="Game.closeVipPanel()">TUTUP / KEMBALI</button>
+  </div>
+</div>
+<button id="adminHudBtn" onclick="Game.openAdminTools()">🛡️ MENU DEVELOPER</button>
+
+<canvas id="gameCanvas"></canvas>
+
+<div id="speechBubble"><span class="speaker" id="bubbleName">Murid</span><span id="bubbleText"></span></div>
+<div id="introOverlay"><div id="introCaption">🚗 Mobil kuning datang...</div></div>
+<div id="subtitleOverlay"></div>
+<audio id="adzanAudio" preload="auto" src="assets/audio/adzanAudio.m4a"></audio>
+<audio id="fatihahAudio" preload="auto" src="assets/audio/fatihahAudio.m4a"></audio>
+<div id="adzanOverlay">
+  <div id="adzanBox">
+    <div id="adzanTitle">🕌 ADZAN</div>
+    <div id="adzanArab"></div>
+    <div id="adzanSubtitle"></div>
+    <div id="adzanTrans"></div>
+  </div>
+</div>
+
+<div id="sleepOverlay">
+  <div class="sleep-icon">🌙</div>
+  <h2>SEDANG ISTIRAHAT</h2>
+  <div class="sleep-btns">
+    <button onclick="Game.wakeUp()">☀️ BANGUN</button>
+    <button class="alt" onclick="Game.openSholatFromSleep()">🕌 JADWAL SHOLAT</button>
+  </div>
+</div>
+
+<div id="hud">
+  <div class="hud-left">
+    <button type="button" id="hudPhoto" class="pf-photo" onclick="Game.openProfile()" aria-label="Buka profil"><img alt="" hidden><span>M</span></button>
+    <div class="hud-info">
+    <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap">
+      <div class="badge nick" id="hudNick">👤 Murid</div>
+      <button id="bookBtn" onclick="Game.openBook()" title="Baca Buku">📖 BUKU</button>
+    </div>
+    <div class="badge money" id="hudMoney">💰 Rp0</div>
+    <div class="badge room" id="hudRoom" style="display:none">🎮 Room: ------</div>
+      </div>
+  </div>
+  <div class="topbtns">
+    <button class="iconbtn mabar-highlight" data-action="mabar" title="Mabar Online">🎮<span style="font-size:8px;font-weight:bold">MABAR</span></button>
+    <button class="iconbtn" id="menuToggleBtn" type="button" title="Sembunyikan / Tampilkan Menu">🙈<span>SEMBUNYI</span></button>
+    <button class="iconbtn" onclick="Game.openInviteMenu()" title="Undang Teman">📨</button>
+    <button class="iconbtn" onclick="Game.openEmailBox()" title="Email Box">✉️<span style="font-size:8px;font-weight:bold">EMAIL</span></button>
+    <button class="iconbtn notif-btn" id="notifBtn" onclick="Game.toggleNotifPanel()" title="Notifikasi">🔔<span class="notif-count" id="notifCount" style="display:none">0</span></button>
+    <button class="iconbtn" title="Daftar Teman" onclick="Game.openFriendList()">👥</button>
+    <button class="iconbtn" data-action="profile" title="Profil">👤</button>
+    <button class="iconbtn" data-action="outfit" title="Ganti Pakaian">👕</button>
+    <button class="iconbtn" data-action="tasks" title="Misi">📋</button>
+    <button class="iconbtn" data-action="settings" title="Pengaturan">⚙️</button>
+    <button class="iconbtn" id="flashlightBtn" onclick="Game.toggleFlashlight()" title="Senter">🔦</button>
+    <div class="badge time iconbtn clock" id="hudTime">🕐<br>--:--</div>
+  </div>
+</div>
+<div id="missionBar">🎯 <b id="missionText"></b></div>
+
+<div id="notifPanel">
+  <div class="nHeader">
+    <span>🔔 Notifikasi</span>
+    <div style="display:flex;gap:6px;align-items:center">
+      <button onclick="Game.clearAllNotifications()" title="Hapus semua notifikasi" style="font-size:11px;padding:6px 8px;background:#b91c1c;color:#fff;border-radius:8px">🗑️ HAPUS SEMUA NOTIFIKASI</button>
+      <button onclick="Game.toggleNotifPanel()">✕</button>
+    </div>
+  </div>
+  <div class="nList" id="notifList">
+    <div class="nEmpty">Belum ada notifikasi</div>
+  </div>
+</div>
+<div id="emailBoxPanel">
+  <div class="eHeader"><span>✉️ MENU EMAIL BOX</span><button onclick="Game.closeEmailBox()" style="background:none;border:0;color:#fff;font-size:20px">✕</button></div>
+  <div id="emailBoxList"><div class="nEmpty">Memuat pesan...</div></div>
+  <div id="emailVipCompose"><textarea id="emailVipMessage" maxlength="1000" placeholder="Tulis pesan untuk Developer (khusus VIP)..."></textarea><button onclick="Game.sendEmailToDeveloper()">📨 KIRIM PESAN KE DEVELOPER</button></div>
+</div>
+
+<div id="touchControls">
+  <button id="sholatBtn" onclick="Game.openSholat()">🕌<br><span style="font-size:8px">JADWAL</span></button>
+  <button id="jualanBtn" onclick="Game.openJualan()">🏪<br><span style="font-size:8px">JUALAN</span></button>
+  <button id="liveMicBtn" onclick="Game.toggleLiveMic()"><span class="lm-ic">🎙️</span><span class="lm-tx">ON MIC</span></button>
+  <div id="joystick"><div id="stick"></div></div>
+  <div id="camArea"></div>
+  <div id="touchBtns">
+    <div class="tbtn mabar-tbtn" id="btnMabar" onclick="Game.openMabar()">🎮<br>MABAR</div>
+    <div class="tbtn run" id="btnRun">LARI</div>
+    <div class="tbtn flashlight" id="btnFlashlight">🔦<br>SENTER</div>
+    <div class="tbtn door" id="btnDoor" onclick="Game.toggleNearDoor()">🚪<br>PINTU</div>
+    <div class="tbtn interact" id="btnInteract">⚡<br>INTERAKSI</div>
+  </div>
+</div>
+<div id="micHud"></div>
+<div id="crosshair"><i class="ch-t"></i><i class="ch-b"></i><i class="ch-l"></i><i class="ch-r"></i><b></b></div>
+<div id="interactPrompt">Tekan INTERAKSI</div>
+
+<div id="dialog">
+  <button class="dclose" onclick="Game.closeDialog()">✕</button>
+  <div class="dname" id="dlgName">NPC</div>
+  <div class="dtext" id="dlgText"></div>
+  <div class="dchoices" id="dlgChoices"></div>
+</div>
+
+<div id="quizOverlay">
+  <div id="quizBox">
+    <div id="quizHeader">
+      <div id="quizSubject">📝 KUIS</div>
+      <div id="quizProgress">Soal 1/8</div>
+      <div id="quizScore">Skor: 0</div>
+    </div>
+    <div id="quizQuestion">Soal...</div>
+    <div id="quizChoices"></div>
+    <div id="quizFeedback"></div>
+    <button class="mbtn gold" id="quizNextBtn" onclick="Game.quizNext()" style="display:none">▶ SOAL BERIKUTNYA</button>
+    <button class="mbtn alt" style="margin-top:8px" onclick="Game.quizClose()">✕ TUTUP KUIS</button>
+  </div>
+</div>
+
+<div id="bookOverlay">
+  <button id="bookCloseBtn" onclick="Game.closeBook()">✕</button>
+  <iframe id="bookIframe" allow="same-origin"></iframe>
+</div>
+
+<div id="mengajiOverlay">
+  <h2>📖 MENGAJI BERSAMA</h2>
+  <div class="surah-title" id="mengajiSurahTitle">Surah Al-Fatihah</div>
+  <div class="arabic-line" id="mengajiArabic"></div>
+  <div class="trans-line" id="mengajiTranslation"></div>
+  <div class="mengaji-progress" id="mengajiProgress"></div>
+  <div class="mengaji-btns">
+    <button class="primary" id="mengajiNextBtn" onclick="Game.mengajiNext()">▶ LANJUT</button>
+    <button onclick="Game.mengajiClose()">✕ TUTUP</button>
+  </div>
+</div>
+
+<div id="gcFeed"></div>
+<div id="gcBubbles"></div>
+<button id="globalChatBtn" onclick="Game.toggleGlobalChat()"><span class="gc-ic" id="gcBtnIc">💬</span><span class="gc-tx" id="gcBtnTx">CHAT SEMUA</span><span class="gc-badge" id="gcBadge">0</span></button>
+<div id="gcPanel">
+  <div class="gc-head">
+    <div class="gc-title"><span class="gc-dot"></span><span id="gcTitleTx">CHAT SEMUA PLAYER</span><small id="gcOnline"></small></div>
+    <button onclick="Game.toggleGlobalChat(false)">✕</button>
+  </div>
+  <div class="gc-note" id="gcNote"></div>
+  <div class="gc-roster" id="gcRoster"></div>
+  <div class="gc-list" id="gcList"><div class="gc-empty" id="gcEmpty">💬 Belum ada obrolan.<br>Sapa semua player di sini!</div></div>
+  <div class="gc-quick" id="gcQuick"></div>
+  <div class="gc-input" id="gcInputRow">
+    <button class="gc-mic" id="gcMic" onclick="Game.voiceToggle('gc')" title="Pesan suara">🎤</button>
+    <div class="vm-rec"><span class="vm-dot"></span><b class="vm-time">0:00</b><span class="vm-hint">Merekam…</span><button class="vm-x" onclick="Game.voiceStop(false)">✕</button><button class="vm-ok" onclick="Game.voiceStop(true)">KIRIM ➤</button></div>
+    <input id="gcInput" type="text" maxlength="140" placeholder="Ketik pesan untuk semua player..." autocomplete="off" onkeydown="event.stopPropagation();if(event.key==='Enter'){event.preventDefault();Game.sendGlobalChat();}" onkeyup="event.stopPropagation()">
+    <button onclick="Game.sendGlobalChat()">KIRIM ➤</button>
+  </div>
+</div>
+
+<div id="chatBox">
+  <div class="chatHeader">
+    <span>💬 Chat dengan <span id="chatPartnerName">Pemain</span></span>
+    <button onclick="Game.closeChat()">✕</button>
+  </div>
+  <div class="chatMessages" id="chatMessages"></div>
+  <div class="chatInput" id="cbInputRow">
+    <button class="gc-mic" onclick="Game.voiceToggle('cb')" title="Pesan suara">🎤</button>
+    <div class="vm-rec"><span class="vm-dot"></span><b class="vm-time">0:00</b><span class="vm-hint">Merekam…</span><button class="vm-x" onclick="Game.voiceStop(false)">✕</button><button class="vm-ok" onclick="Game.voiceStop(true)">KIRIM ➤</button></div>
+    <input type="text" id="chatInput" placeholder="Tuliskan..." onkeydown="if(event.key==='Enter')Game.sendChat()">
+    <button onclick="Game.sendChat()">Kirim</button>
+  </div>
+</div>
+
+<div id="toast"></div>
+
+<div class="modal" id="kelasModal">
+  <div class="modal-box">
+    <h2>📚 PILIH KELAS</h2>
+    <div class="kelasGrid" id="kelasGrid"></div>
+    <div class="row" style="margin-top:12px">
+      <button class="mbtn alt" onclick="Game.closeKelasSelect()">TUTUP</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="jualanModal">
+  <div class="modal-box">
+    <h2>🏪 TOKO SAYA (Jualan)</h2>
+    <p style="font-size:12px;color:#aaa;text-align:center;margin-bottom:12px">Buat produk yang ingin kamu jual ke teman saat mabar!</p>
+    <label>Nama Produk</label>
+    <input type="text" id="jualanName" maxlength="24" placeholder="Contoh: Minum Nobo">
+    <label>Harga (Rp)</label>
+    <input type="text" id="jualanPrice" maxlength="10" placeholder="3500" inputmode="numeric">
+    <button class="mbtn gold" onclick="Game.addJualanItem()">➕ TAMBAH PRODUK</button>
+    <div id="jualanError" style="color:#ff6b6b;font-size:12px;text-align:center;min-height:16px;margin-top:6px"></div>
+    <div style="margin:14px 0 6px;color:#7cf0b0;font-size:13px;font-weight:bold">📦 Produk Saya (<span id="jualanCount">0</span>/5):</div>
+    <div id="jualanList" style="background:rgba(0,0,0,.3);border-radius:12px;padding:10px;max-height:220px;overflow-y:auto;margin-bottom:10px"></div>
+    <button class="mbtn red" onclick="Game.clearJualan()">🗑️ HAPUS SEMUA</button>
+    <div class="row" style="margin-top:8px">
+      <button class="mbtn alt" onclick="Game.closeJualan()">TUTUP</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="sholatModal">
+  <div class="modal-box">
+    <h2>🕌 JADWAL SHOLAT</h2>
+    <div id="sholatList"></div>
+    <div style="text-align:center;color:#9fd6ff;font-size:12px;margin-top:12px" id="sholatNow"></div>
+    <div class="row" style="margin-top:12px"><button class="mbtn" style="background:linear-gradient(135deg,#0f766e,#059669);color:#fff;border:2px solid #fde68a;width:100%" onclick="Game.playFatihah()">📖 AL-FATIHAH • Ayat 1–7 + Subtitle</button></div>
+    <div class="row" style="margin-top:12px">
+      <button class="mbtn gold" onclick="Game.testAdzan()">🔊 TEST ADZAN</button>
+      <button class="mbtn alt" onclick="Game.closeSholat()">TUTUP</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="profileModal">
+  <div class="modal-box" role="dialog" aria-labelledby="pfTitle">
+    <div class="pf-head">
+      <h2 id="pfTitle">Profil saya</h2>
+      <button type="button" class="pf-x" onclick="Game.closeProfile()" aria-label="Tutup">✕</button>
+    </div>
+    <div class="pf-card">
+      <div class="pf-photo pf-big" id="pfPreview"><img alt="Foto profil" hidden><span>M</span></div>
+      <div class="pf-who">
+        <b id="pfName">Murid</b>
+        <small id="pfKelas">Kelas 1</small>
+        <label class="pf-btn" for="pfFile">📷 Upload foto</label>
+        <input type="file" id="pfFile" accept="image/*" class="pf-file" onchange="Game.pickPhoto(this)">
+        <button type="button" class="pf-del" id="pfRemove" onclick="Game.removePhoto()" hidden>Hapus foto</button>
+      </div>
+    </div>
+    <label for="profileNick">Nama panggilan</label>
+    <input type="text" id="profileNick" maxlength="16" value="Murid" oninput="Game._renderPfPreview()">
+    <label>Gender</label>
+    <div id="genderChips"></div>
+    <div class="pf-actions">
+      <button class="mbtn alt" onclick="Game.closeProfile()">Batal</button>
+      <button class="mbtn gold" onclick="Game.saveProfile()">Simpan profil</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="outfitModal">
+  <div class="modal-box of-box">
+    <div class="of-hero">
+      <div class="of-hero-ic">👕</div>
+      <div class="of-hero-tx">
+        <div class="of-bism">بِسْمِ ٱللَّٰهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</div>
+        <h2>GANTI PAKAIAN</h2>
+        <span class="of-chip">BUTIK MUSLIM AL HIJRAH</span>
+      </div>
+    </div>
+    <div class="outfitContainer">
+      <div class="outfitPreview"><canvas id="outfitPreviewCanvas"></canvas><div class="preview-label">Preview 3D</div></div>
+      <div class="outfitItems" id="outfitItemsList"></div>
+    </div>
+    <div class="of-actions">
+      <button class="mbtn gold" onclick="Game.saveOutfit()">💾 TERAPKAN</button>
+      <button class="mbtn alt" onclick="Game.closeOutfit()">TUTUP</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal islamic" id="mabarModal">
+  <div class="modal-box mb-box">
+    <div class="mb-hero">
+      <div class="mb-hero-icon">☪</div>
+      <div class="mb-hero-text">
+        <div class="mb-bismillah">بِسْمِ ٱللَّٰهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</div>
+        <h2>Mabar Online</h2>
+        <span class="mb-chip"><i></i>2–5 pemain</span>
+      </div>
+    </div>
+    <div id="mabarIdle">
+      <p class="mb-sub">Belajar dan bermain bersama teman. Buat room sebagai tuan rumah, atau masuk dengan kode dari temanmu.</p>
+      <div class="mb-card">
+        <label for="mabarRoomName">Nama room</label>
+        <input type="text" id="mabarRoomName" class="mb-field" maxlength="22" placeholder="contoh: Majelis Kelas 6" autocomplete="off">
+        <label for="mabarMaxPlayers">Jumlah pemain maksimal</label>
+        <select id="mabarMaxPlayers" class="mb-field"><option value="2">2 pemain</option><option value="3">3 pemain</option><option value="4">4 pemain</option><option value="5" selected>5 pemain</option></select>
+        <button class="mbtn gold mb-host" onclick="Game.createRoom()">
+          <span class="mb-bi">🕌</span>
+          <span class="mb-bt"><b>Buat room (tuan rumah)</b><small>Dapatkan kode lalu ajak teman</small></span>
+          <span class="mb-arrow">›</span>
+        </button>
+      </div>
+      <div class="mb-or"><span>atau</span></div>
+      <label for="mabarCodeInput">Masuk dengan kode room</label>
+      <input type="text" id="mabarCodeInput" class="room-input-code" maxlength="6" inputmode="numeric" placeholder="······" autocomplete="off">
+      <button class="mbtn cyan" onclick="Game.joinRoom()">Masuk room</button>
+      <div class="room-status" id="mabarStatus" style="display:none"></div>
+      <div class="row" style="margin-top:6px"><button class="mbtn alt" onclick="Game.closeMabar()">Tutup</button></div>
+    </div>
+    <div id="mabarInRoom" style="display:none">
+      <div class="room-code-display">
+        <div class="mb-rt" id="mabarRoomTitle">Room Mabar</div>
+        <div class="room-code-big" id="mabarRoomCode">------</div>
+        <div class="mb-role" id="mabarRoomRole">Bagikan kode ini ke temanmu</div>
+        <div class="mb-cp"><button class="mbtn alt" onclick="Game.copyRoomCode(false)">📋 Salin kode</button><button class="mbtn alt" onclick="Game.copyRoomCode(true)">📤 Bagikan</button></div>
+      </div>
+      <div class="mb-count" id="mabarCount">0 / 5 pemain</div>
+      <div class="room-players-list" id="mabarPlayersList"></div>
+      <div class="room-status" id="mabarRoomStatus">✅ Terhubung</div>
+      <div class="row" style="margin-top:4px"><button class="mbtn cyan" onclick="Game.openInviteFriends()">👥 Undang teman</button></div>
+      <button class="mbtn start-mabar" id="btnStartMabar" onclick="Game.startMabarSession()">🚀 Mulai mabarnya</button>
+      <div class="row" style="margin-top:4px"><button class="mbtn red" onclick="Game.leaveRoom()">🚪 Keluar room</button><button class="mbtn alt" onclick="Game.closeMabar()">Tutup</button></div>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="tasksModal">
+  <div class="modal-box">
+    <h2>📋 MISI & KEGIATAN</h2>
+    <div id="tasksList"></div>
+    <div class="row" style="margin-top:12px"><button class="mbtn alt" onclick="Game.closeTasks()">TUTUP</button></div>
+  </div>
+</div>
+
+<div class="modal" id="settingsModal">
+  <div class="modal-box st-box">
+    <div class="st-hero">
+      <div class="st-lantern l1">🏮</div>
+      <div class="st-lantern l2">🏮</div>
+      <div class="st-moon">🌙</div>
+      <h2>⚙️ PENGATURAN</h2>
+    </div>
+    <div class="st-card">
+      <div class="st-ct"><span class="st-ic">🎥</span>Kamera</div>
+      <label>Mode Kamera</label>
+      <select id="camMode"><option value="third">Kamera Ketiga</option><option value="first">Kamera Pertama</option><option value="observer">Kamera Pengamat</option></select>
+      <label>Sensitivitas Kamera: <span id="sensVal">1.0</span></label>
+      <input type="range" id="camSens" min="0.3" max="2.5" step="0.1" value="1.0" style="width:100%">
+      <label>🔍 Kamera Zoom: <span id="zoomVal">7.0</span></label>
+      <div style="display:flex;gap:8px;align-items:center"><button type="button" class="zbtn" id="zoomOutBtn">➖</button><input type="range" id="camZoom" min="2.5" max="20" step="0.5" value="7" style="flex:1"><button type="button" class="zbtn" id="zoomInBtn">➕</button></div>
+      <div style="font-size:11px;opacity:.75;margin-top:4px">Kecil = dekat ke karakter, besar = menjauh. Bisa juga: scroll mouse, cubit 2 jari di layar, atau tombol + / −.</div>
+    </div>
+    <div class="st-card">
+      <div class="st-ct"><span class="st-ic">🎨</span>Tampilan</div>
+      <label>🎮 Pilih Grafik Game</label>
+      <div class="gfx-grid" id="gfxGrid">
+        <button type="button" class="gfx-opt sel" data-gfx="default"><span class="gfx-ic">🎮</span><b>GRAFIK DEFAULT</b><small>Seimbang, tampilan bawaan game</small></button>
+        <button type="button" class="gfx-opt" data-gfx="realistic"><span class="gfx-ic">📷</span><b>GRAFIK REALISTIC</b><small>Cahaya sinematik &amp; bayangan halus (butuh perangkat kuat)</small></button>
+        <button type="button" class="gfx-opt" data-gfx="anime"><span class="gfx-ic">🌸</span><b>GRAFIK ANIME 3D</b><small>Warna cerah, cel-shading &amp; garis tepi karakter</small></button>
+        <button type="button" class="gfx-opt" data-gfx="slow"><span class="gfx-ic">🐢</span><b>GRAFIK SLOW</b><small>Super ringan untuk HP lemot: tanpa bayangan</small></button>
+      </div>
+      <div class="gfx-hint">Grafik langsung diterapkan saat dipilih &amp; tersimpan otomatis.</div>
+      <label>Kualitas Grafis</label>
+      <select id="qualitySel"><option value="low">Rendah</option><option value="med" selected>Sedang</option><option value="high">Tinggi</option></select>
+      <label>🏷️ Tag Name Diri Sendiri</label>
+      <select id="ownNameTagSel"><option value="show">👁️ LIHAT TAG NAME DIRI SENDIRI</option><option value="hide">🙈 SEMBUNYIKAN TAG NAME DIRI SENDIRI</option></select>
+    </div>
+    <div class="st-card">
+      <div class="st-ct"><span class="st-ic">🕌</span>Waktu</div>
+      <label>🕐 Siklus Waktu</label>
+      <select id="timeCycleSel">
+        <option value="realtime" selected>Realtime (Waktu Dunia)</option>
+        <option value="subuh">Subuh (04:30)</option>
+        <option value="dhuha">Dhuha (07:00)</option>
+        <option value="dzuhur">Dzuhur (12:00)</option>
+        <option value="ashar">Ashar (15:15)</option>
+        <option value="maghrib">Maghrib (18:00)</option>
+        <option value="isya">Isya (19:15)</option>
+      </select>
+    </div>
+    <div class="st-card">
+      <div class="st-ct"><span class="st-ic">🌦️</span>Cuaca</div>
+      <label>🌦️ Cuaca</label>
+      <select id="weatherSel">
+        <option value="hujan">🌧️ HUJAN</option>
+        <option value="cerah" selected>☀️ CERAH</option>
+        <option value="mendung">☁️ MENDUNG</option>
+      </select>
+    </div>
+    <div class="st-actions"><button class="mbtn gold" onclick="Game.saveSettings()">💾 SIMPAN</button><button class="mbtn alt" onclick="Game.closeSettings()">TUTUP</button></div>
+    <div class="st-more">
+      <button class="mbtn alt st-out" onclick="Game.logout()">🚪 LOGOUT</button>
+      <button class="mbtn alt st-danger" onclick="Game.resetSave()">🗑️ HAPUS PROGRES</button>
+    </div>
+  </div>
+</div>
+
+<div id="quranOverlay">
+  <h2>📖 MEMBACA AL-QUR'AN</h2>
+  <div id="surahInfo" style="text-align:center;color:#9fd6ff;font-size:13px;margin-bottom:12px"></div>
+  <div class="arabic" id="quranArabic"></div>
+  <div class="translation" id="quranTranslation"></div>
+  <div class="quranControls">
+    <button onclick="Game.quranPrev()">◀</button>
+    <button onclick="Game.quranNext()">▶</button>
+    <button onclick="Game.quranDone()">✅ SELESAI</button>
+  </div>
+</div>
+
+<div id="writeOverlay">
+  <h2>✍️ MENULIS ILMU ISLAM</h2>
+  <div style="background:rgba(255,255,255,.05);border:1px solid rgba(255,215,0,.3);border-radius:14px;padding:12px;margin-bottom:10px"><div id="writePrompt" style="font-size:13px;color:#7cf0b0;margin-bottom:6px">Tugas:</div><div id="writeMaterial" style="font-size:14px;line-height:1.5;background:rgba(0,0,0,.3);padding:10px;border-radius:10px"></div></div>
+  <div style="background:rgba(255,255,255,.05);border:1px solid rgba(255,215,0,.3);border-radius:14px;padding:12px;margin-bottom:10px"><div style="font-size:13px;color:#7cf0b0;margin-bottom:6px">✏️ Buku:</div><textarea id="writeInput" placeholder="Ketik..." style="width:100%;min-height:100px;padding:10px;border-radius:10px;border:1px solid rgba(255,215,0,.4);background:rgba(0,0,0,.4);color:#fff;font-size:14px"></textarea></div>
+  <div class="writeBtns">
+    <button onclick="Game.writeCheck()">🔍</button>
+    <button onclick="Game.writeSave()">💾</button>
+    <button onclick="Game.writeClear()">🗑️</button>
+    <button onclick="Game.writeDone()">✅</button>
+  </div>
+</div>
+
+<div id="micOverlay">
+  <h2>🎙️ SETORAN HAFALAN</h2>
+  <div id="micInfo" style="font-size:13px;color:#9fd6ff;margin-bottom:16px"></div>
+  <div id="micLevel" style="width:200px;height:14px;background:rgba(255,255,255,.15);border-radius:7px;overflow:hidden"><div id="micLevelFill" style="height:100%;width:0%;background:linear-gradient(90deg,#0a7a4a,#ffd700);transition:width .1s"></div></div>
+  <div class="micBtns">
+    <button id="btnMicStart" onclick="Game.micStart()">🎤 AKTIFKAN</button>
+    <button id="btnMicStop" onclick="Game.micStop()" style="display:none">⏹ SELESAI</button>
+    <button onclick="Game.micClose()">TUTUP</button>
+  </div>
+</div>
+
+<div class="modal" id="friendListModal">
+  <div class="modal-box">
+    <h2>👥 DAFTAR TEMAN</h2>
+    <div class="friend-header">
+      <span>ID Akun Kamu: <b style="color:#ffd700" id="friendMyId">------</b></span>
+      <button class="friend-refresh" onclick="Game.renderFriendList()" style="background:rgba(255,215,0,.2);border:1px solid rgba(255,215,0,.4);color:#fff;border-radius:8px;padding:4px 10px;cursor:pointer;font-size:14px">🔄</button>
+    </div>
+    <div id="friendListBox" style="background:rgba(0,0,0,.3);border-radius:12px;padding:10px;max-height:340px;overflow-y:auto;margin-bottom:10px"></div>
+    <div style="color:#7cf0b0;font-size:12px;margin:10px 0 6px">➕ TAMBAH TEMAN (via ID)</div>
+    <div class="row" style="gap:6px">
+      <input type="text" id="addFriendIdInput" maxlength="6" placeholder="Kode ID 6 digit" style="flex:2;padding:10px;border-radius:10px;border:1px solid rgba(255,215,0,.4);background:rgba(0,0,0,.4);color:#fff;font-size:14px;letter-spacing:3px;text-align:center;font-family:'Courier New',monospace">
+      <button class="mbtn gold" style="margin:0;flex:1;min-width:80px" onclick="Game.addFriendById()">➕ ADD</button>
+    </div>
+    <div class="row" style="margin-top:10px">
+      <button class="mbtn alt" onclick="Game.closeFriendList()">TUTUP</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="friendChatModal">
+  <div class="modal-box" style="max-width:560px">
+    <h2>💬 CHAT / NGOBROL</h2>
+    <div style="color:#9fd6ff;font-size:11px;text-align:center;margin-bottom:10px">Pilih teman untuk mulai chat. Jika belum ada teman, tambahkan via ID.</div>
+    <div id="chatFriendsList" style="background:rgba(0,0,0,.3);border-radius:12px;padding:10px;max-height:280px;overflow-y:auto"></div>
+    <div style="margin-top:12px;border-top:1px solid rgba(255,215,0,.3);padding-top:10px">
+      <div style="color:#7cf0b0;font-size:12px;margin-bottom:6px">💬 Kirim pesan cepat ke ID:</div>
+      <div class="row" style="gap:6px">
+        <input type="text" id="chatTargetId" maxlength="6" placeholder="ID teman" style="flex:1;padding:8px;border-radius:8px;border:1px solid rgba(255,215,0,.4);background:rgba(0,0,0,.4);color:#fff;font-size:13px;letter-spacing:2px;text-align:center;font-family:'Courier New',monospace">
+        <input type="text" id="chatMsgInput" placeholder="Tulis pesan..." style="flex:2;padding:8px;border-radius:8px;border:1px solid rgba(255,215,0,.4);background:rgba(0,0,0,.4);color:#fff;font-size:13px">
+        <button class="mbtn gold" style="margin:0;flex:0 0 70px;min-width:70px" onclick="Game.sendDirectMessage()">KIRIM</button>
+      </div>
+    </div>
+    <div class="row" style="margin-top:10px">
+      <button class="mbtn alt" onclick="Game.closeFriendChat()">TUTUP</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="directChatModal">
+  <div class="modal-box" style="max-width:560px">
+    <h2 id="directChatTitle">💬 Chat</h2>
+    <div class="direct-chat-messages" id="directChatMessages"></div>
+    <div class="row" style="margin-top:10px;gap:6px">
+      <input type="text" id="directChatInput" placeholder="Tulis pesan..." style="flex:1;padding:10px;border-radius:10px;border:1px solid rgba(255,215,0,.4);background:rgba(0,0,0,.4);color:#fff;font-size:14px" onkeydown="if(event.key==='Enter')Game.sendDirectChatMessage()">
+      <button class="mbtn gold" style="margin:0;flex:0 0 90px;min-width:90px" onclick="Game.sendDirectChatMessage()">KIRIM</button>
+    </div>
+    <div class="row" style="margin-top:10px">
+      <button class="mbtn red" onclick="Game.clearDirectChatHistory()">🗑️ HAPUS RIWAYAT CHAT</button>
+      <button class="mbtn alt" onclick="event.stopPropagation();Game.closeDirectChat()">TUTUP</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="inviteMenuModal">
+  <div class="modal-box">
+    <h2>📨 UNDANG TEMAN MABAR ONLINE</h2>
+    <p style="font-size:12px;color:#9fd6ff;text-align:center;margin-bottom:12px">Pilih cara mengundang teman.</p>
+    <button class="mbtn cyan" onclick="Game.openDirectInviteFriends()">🌐 UNDANG MABAR ONLINE TANPA ROOM</button>
+    <button class="mbtn gold" onclick="Game.openRoomInviteFromMenu()">🎮 UNDANG TEMAN KE ROOM GAME MABAR</button>
+    <button class="mbtn alt" onclick="Game.closeInviteMenu()">TUTUP</button>
+  </div>
+</div>
+
+<div class="modal" id="inviteFriendsModal">
+  <div class="modal-box">
+    <h2>👥 UNDANG TEMAN KE ROOM</h2>
+    <p style="font-size:12px;color:#9fd6ff;text-align:center;margin-bottom:10px">Pilih teman yang ingin diundang. Undangan akan dikirim via notifikasi.</p>
+    <div id="inviteFriendsList" style="background:rgba(0,0,0,.3);border-radius:12px;padding:10px;max-height:340px;overflow-y:auto"></div>
+    <div class="row" style="margin-top:10px">
+      <button class="mbtn alt" onclick="Game.closeInviteFriends()">TUTUP</button>
+    </div>
+  </div>
+</div>
+
+
+<audio id="dialogVoiceAudio" preload="auto" loop src="assets/audio/dialogVoiceAudio.mp3"></audio>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-database-compat.js"></script>
+
+<script src="js/01-inti-data.js"></script>
+<script src="js/01-inti-firebase.js"></script>
+<script src="js/01-inti-game.js"></script>
+
+<link rel="stylesheet" href="css/03-memancing.css">
+<div id="fishControls"><button id="fishCast">🎣 PANCING</button></div>
+<div id="fishInventory"><button id="fishEat">🍽️ MAKAN IKAN</button><button id="fishSell">💰 JUAL IKAN</button></div>
+<div id="fishToast"></div>
+<script src="js/02-memancing.js"></script>
+
+
+// Bersihkan avatar saat keluar halaman. onDisconnect juga terpasang di Firebase
+// sebagai fallback jika browser ditutup paksa atau koneksi internet terputus.
+if (!window.sekolahMuslimPublicPageExitCleanup) {
+  window.sekolahMuslimPublicPageExitCleanup = true;
+  const removePublicAvatar = () => {
+    try {
+      const st = window.Game && Game.state;
+      if (st && st.publicServerMode && st.currentRoomCode && window.mabarDB && st.anonymousUserId) {
+        mabarDB.ref('rooms/' + st.currentRoomCode + '/players/' + st.anonymousUserId).remove().catch(() => {});
+      }
+    } catch (e) {}
+  };
+  window.addEventListener('pagehide', removePublicAvatar);
+  window.addEventListener('beforeunload', removePublicAvatar);
+}
+
+<script src="js/03-al-hijrah.js" id="alHijrahPatch"></script>
+<script src="js/04-al-hijrah-2.js" id="alHijrahPatch2"></script>
+<script src="js/05-dunia-init.js"></script>
+<link rel="stylesheet" href="css/04-bedug.css">
+<button id="bedugBtn" type="button"><span style="font-size:26px">🥁</span><span>PUKUL BEDUG<small>atau tekan B</small></span></button>
+<script src="js/06-bedug.js"></script>
+<link rel="stylesheet" href="css/05-sepeda.css">
+<button id="bikeBtn" type="button"><span>🚲</span><b id="bikeBtnTxt">NAIK</b></button>
+<div id="bikeHud"><div class="bkSpd"><b id="bikeKmh">0</b><small>km/j</small></div><div class="bkBar" id="bikeBarWrap"><i id="bikeBar"></i></div><div class="bkMeta"><span id="bikeDist">0.00 km</span><span id="bikeLamp">💡 LED AUTO</span></div></div>
+<button class="bkbtn" id="bkLeft" type="button"><span>◀</span>KIRI</button>
+<button class="bkbtn" id="bkRight" type="button"><span>▶</span>KANAN</button>
+<button class="bkbtn" id="bkGas" type="button"><span>⚡</span>GAS</button>
+<button class="bkbtn" id="bkFwd" type="button"><span>▲</span>MAJU</button>
+<button class="bkbtn" id="bkBack" type="button"><span>▼</span>MUNDUR</button>
+<script src="js/07-sepeda.js"></script>
+<link rel="stylesheet" href="css/06-kursi.css">
+<div id="seatBtns">
+  <button class="seatBtn" id="btnSeatChair" type="button">🪑 Duduk di Kursi</button>
+  <button class="seatBtn" id="btnSeatSaung" type="button">🛖 Duduk di Saung</button>
+  <button class="seatBtn" id="btnLieSaung" type="button">😴 Tiduran di Saung</button>
+  <button class="seatBtn" id="btnStand" type="button">🧍 Berdiri</button>
+</div>
+
+<!-- ===== MODUL: duduk (kursi/saung/emote), langit shader, hewan + suara, Bilal mengaji ===== -->
+<script src="js/08-kursi-duduk.js"></script>
+
+
+<script src="js/09-menu-kamera-zoom.js"></script>
+
+<script src="js/10-pakaian-preview.js"></script>
+
+<link rel="stylesheet" href="css/07-joystick.css">
+<script src="js/11-joystick.js"></script>
+<!-- ===== MODUL: AYUNAN (2 ayunan di dekat gubuk/saung) ===== -->
+<script src="js/12-aktivitas.js"></script>
+<link rel="stylesheet" href="css/08-mabar.css" id="mabarIslamicCss">
+<script src="js/13-mabar-realtime.js" id="mabarRealtimePatch"></script>
+<link rel="stylesheet" href="css/09-tema-al-hijrah.css" id="alHijrahTheme">
+<script src="js/14-perbaikan-al-hijrah.js" id="alHijrahFixPack"></script>
+<link rel="stylesheet" href="css/10-nusa-ui.css" id="nusaUI">
+<div id="nusaVignette"></div>
+<script src="js/15-nusa-overhaul.js" id="nusaOverhaul"></script>
+
+
+<link rel="stylesheet" href="css/11-nusa-menu.css" id="nusaMenu">
+<div id="creditScreen"><button id="creditClose" onclick="document.getElementById('creditScreen').classList.remove('show')">✕ TUTUP</button>
+<div id="creditRoll"><h1>Muslim School Simulator</h1><p style="color:#7dffc0">Sekolah Al Hijrah</p>
+<h3>PEMBUAT</h3><p><b>Sendy Maulana</b></p>
+<h3>GAME DESIGN &amp; PROGRAMMING</h3><p>Sendy Maulana</p>
+<h3>MULTIPLAYER (MABAR ONLINE)</h3><p>Firebase Realtime Database</p>
+<h3>ENGINE GRAFIS</h3><p>Three.js</p>
+<h3>SUARA</h3><p>Adzan, Al-Fatihah, Hadroh &amp; efek suara</p>
+<h3>TERIMA KASIH</h3><p>Seluruh pemain &amp; komunitas</p><p>Guru, santri &amp; santriwati</p>
+<p style="margin-top:36px;color:#19e68c">بارك الله فيكم</p></div></div>
+<script src="js/16-nusa-karakter.js" id="nusaChar"></script>
+<script src="js/17-home-router.js" id="homeRouter"></script>
+<link rel="stylesheet" href="css/12-profil-ringkas.css" id="profileUI">
+<script src="js/18-suara-sepeda.js" id="bikeSound"></script>
+<div id="profilePage" role="dialog" aria-label="Profil" hidden>
+  <div class="pp-stage">
+    <button type="button" class="pp-back">← Kembali</button>
+    <canvas id="ppCanvas" aria-label="Karakter kamu, geser untuk memutar"></canvas>
+    <div class="pp-dock">
+      <div id="ppActs"><button data-act="salam">👋 Salam</button><button data-act="jump">⬆️ Lompat</button><button data-act="spin">🌀 Putar</button></div>
+      <div id="ppThemes"><button data-theme="malam">🏫 Sekolah</button><button data-theme="pagi">🌤️ Pagi</button><button data-theme="neon">✨ Neon</button></div>
+    </div>
+  </div>
+  <div class="pp-board">
+    <h2>Profil pemain</h2>
+    <div class="pf-photo" id="ppPhoto"><img alt="Foto profil" hidden><span>M</span></div>
+    <div class="pp-name" id="ppName">Murid</div>
+    <div class="pp-id">ID pemain<b id="ppId">------</b></div>
+    <div class="pp-level"><span id="ppLevel"></span><i><em id="ppXp"></em></i><small id="ppNext"></small></div>
+    <div class="pp-stats" id="ppStats"></div>
+    <h3>Lencana</h3>
+    <div class="pp-badges" id="ppBadges"></div>
+  </div>
+</div>
+<link rel="stylesheet" href="css/13-profil.css" id="profilePageUI">
+<script src="js/19-profil.js" id="profilePageJS"></script>
+<div id="shotBar" hidden>
+  <button type="button" id="shotPhoto">📷 Foto</button>
+  <button type="button" id="shotRec">⏺ Rekam</button>
+  <button type="button" id="shotClose" aria-label="Tutup">✕</button>
+</div>
+<div id="shotView" role="dialog" aria-label="Hasil tangkapan" hidden>
+  <div id="shotMedia"></div>
+  <div class="sv-row">
+    <button type="button" id="shotShare">📤 Simpan ke galeri</button>
+    <a id="shotDown">⬇️ Download</a>
+    <button type="button" id="shotDone">Tutup</button>
+  </div>
+</div>
+<link rel="stylesheet" href="css/14-foto-rekam.css" id="shotUI">
+<script src="js/20-foto-rekam.js" id="shotJS"></script>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/15-font-hud.css">
+<script src="js/21-grafik-lembut.js"></script>
+<link rel="stylesheet" href="css/16-tema-senja.css" id="senja">
+<div id="splash"><i></i><b>Sekolah Al Hijrah</b><small>Senja di Kampung Santri</small></div>
+<div id="izin"></div><button id="ketuk">🚪 Ketuk pintu (E)</button>
+<script src="js/22-dialog-warga.js"></script>
+<link rel="stylesheet" href="css/17-modal.css" id="nur">
+<script src="js/23-gaya-toon.js"></script>
+<script src="js/24-busana.js"></script>
+<script src="js/25-kursi-mabar.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/18-peran.css">
+<div id="peranLayar"><h2>Pembagian Peran</h2><div id="peranKartu"><i></i><b></b></div><div id="peranDaftar"></div><button id="peranOk">Bismillah, mulai</button></div>
+<div id="peranLencana"></div>
+<link rel="stylesheet" href="css/19-coba-peran.css">
+<script src="js/26-peran-kepsek.js"></script>
+<script src="js/27-angkot-rute-mabar.js"></script>
+<script src="js/28-angkot-openworld.js"></script>
+<script src="js/29-hud-dan-chat-npc.js"></script>
+<link rel="stylesheet" href="css/20-menu-awal-dan-profil.css">
+<!-- ===== PERAPIHAN UI: atur tombol konteks dan gaya bersama di sini ===== -->
+<link rel="stylesheet" href="css/21-ui-rapi.css" id="uiRapi">
+<script src="js/30-dok-tombol.js"></script>
+</body>
+</html>
