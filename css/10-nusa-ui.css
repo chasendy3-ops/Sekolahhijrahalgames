@@ -1,0 +1,19 @@
+
+:root{--emerald:#0f766e;--gold:#e6b422;--ink:#06231f}
+.badge{background:linear-gradient(135deg,rgba(6,35,31,.82),rgba(10,70,60,.7))!important;border:1px solid rgba(230,180,34,.55)!important;border-radius:16px!important;font-weight:600;letter-spacing:.2px;box-shadow:0 4px 14px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.12);font-size:12.5px!important}
+.iconbtn{background:radial-gradient(circle at 30% 25%,rgba(20,110,95,.95),rgba(6,35,31,.95))!important;border:2px solid var(--gold)!important;border-radius:16px!important;transition:transform .15s,box-shadow .2s;box-shadow:0 6px 16px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.2)!important}
+.iconbtn:active{transform:scale(.9)}
+.tbtn{background:radial-gradient(circle at 30% 25%,rgba(20,110,95,.9),rgba(6,35,31,.9))!important;border:2px solid rgba(230,180,34,.8)!important;box-shadow:0 5px 14px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.22);transition:transform .12s}
+.tbtn.interact{background:radial-gradient(circle at 30% 25%,#f6d365,#c99a00)!important}
+#joystick{background:radial-gradient(circle,rgba(255,255,255,.14),rgba(255,255,255,.04))!important;border:2px solid rgba(230,180,34,.6)!important;box-shadow:0 0 22px rgba(230,180,34,.25),inset 0 0 18px rgba(0,0,0,.25)}
+#stick{background:radial-gradient(circle at 35% 30%,#fff3b0,#e6b422 60%,#a67c00)!important;box-shadow:0 4px 10px rgba(0,0,0,.5)}
+#missionBar{background:linear-gradient(90deg,rgba(6,35,31,.85),rgba(15,118,110,.8),rgba(6,35,31,.85))!important;border:1px solid var(--gold)!important;border-radius:18px!important;box-shadow:0 4px 16px rgba(0,0,0,.4)}
+#interactPrompt{background:linear-gradient(135deg,rgba(6,35,31,.92),rgba(15,90,75,.9))!important;border:2px solid var(--gold)!important;animation:nusaPop .35s cubic-bezier(.2,1.6,.4,1)}
+@keyframes nusaPop{from{transform:scale(.6);opacity:0}to{transform:scale(1);opacity:1}}
+#dialog{backdrop-filter:blur(8px)}
+#dialog .dchoice{transition:transform .12s,background .2s}
+#dialog .dchoice:active{transform:scale(.97)}
+#loader{background:linear-gradient(180deg,#08213a 0%,#0f5b52 55%,#e6a84a 100%)!important}
+#loader::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.12;background:repeating-conic-gradient(from 45deg,#fff 0 12.5%,transparent 0 25%) 0 0/46px 46px}
+#loader *{animation-timing-function:ease-in-out}
+#nusaVignette{position:fixed;inset:0;pointer-events:none;z-index:12;background:radial-gradient(ellipse at center,transparent 55%,rgba(0,20,15,.38) 100%),linear-gradient(180deg,rgba(255,190,90,.07),transparent 40%)}
