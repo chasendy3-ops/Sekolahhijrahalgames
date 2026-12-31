@@ -1,0 +1,46 @@
+
+#mabarModal.islamic{background:radial-gradient(ellipse at 50% 0%,rgba(212,175,55,.2),rgba(2,18,14,.95) 66%)}
+#mabarModal.islamic .modal-box.mb-box{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56'%3E%3Cg fill='none' stroke='%23d4af37' stroke-opacity='.14'%3E%3Crect x='14' y='14' width='28' height='28'/%3E%3Crect x='14' y='14' width='28' height='28' transform='rotate(45 28 28)'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(180deg,#0b4a3a,#052a21);border:2px solid #d4af37;border-radius:22px;box-shadow:inset 0 0 0 5px #052a21,inset 0 0 0 6px rgba(212,175,55,.55),0 22px 54px rgba(0,0,0,.65);color:#f6efdc}
+#mabarModal.islamic .mb-hero{flex-direction:column;text-align:center;gap:8px;margin-bottom:10px}
+#mabarModal.islamic .mb-hero-icon{width:60px;height:72px;border-radius:30px 30px 8px 8px;border:2px solid #d4af37;background:linear-gradient(180deg,#0f6b54,#073a2e);color:#f2d27a;font-size:34px;display:flex;align-items:center;justify-content:center;box-shadow:0 0 18px rgba(212,175,55,.35)}
+#mabarModal.islamic .mb-hero-text{text-align:center}
+#mabarModal.islamic .mb-bismillah{font-family:'Amiri','Scheherazade New',serif;font-size:19px;color:#f2d27a;direction:rtl;margin-bottom:2px}
+#mabarModal.islamic .mb-hero-text h2{font-family:'Amiri',Georgia,serif;font-size:26px;letter-spacing:.5px;color:#f6efdc;text-shadow:none;margin:0}
+#mabarModal.islamic .mb-chip{color:#f2d27a;background:rgba(212,175,55,.12);border:1px solid rgba(212,175,55,.45);letter-spacing:.4px;text-transform:none;font-size:11.5px}
+#mabarModal.islamic .mb-sub{color:#cfe3d6!important;text-align:center!important}
+#mabarModal.islamic label{color:#e9d28a;text-transform:none;letter-spacing:.3px;font-size:12.5px}
+#mabarModal.islamic .mb-card{background:rgba(0,0,0,.22);border:1px solid rgba(212,175,55,.3);border-radius:16px;padding:12px}
+#mabarModal.islamic .mb-field{width:100%;box-sizing:border-box;margin:0 0 10px;padding:11px 12px;border-radius:12px;border:1.5px solid rgba(212,175,55,.55);background:#f6efdc;color:#052a21;font:600 14px 'Segoe UI',Arial,sans-serif;outline:none}
+#mabarModal.islamic .mb-field:focus,#mabarModal.islamic .room-input-code:focus{border-color:#f2d27a!important;box-shadow:0 0 0 4px rgba(212,175,55,.25)!important}
+#mabarModal.islamic .room-input-code{background:#f6efdc!important;color:#052a21!important;border:2px solid #d4af37!important;border-radius:14px;font-weight:800}
+#mabarModal.islamic .room-input-code::placeholder{color:#8a9a8f}
+#mabarModal.islamic .mbtn{text-transform:none;letter-spacing:.3px;font-weight:800;border-radius:14px}
+#mabarModal.islamic .mbtn.gold{background:linear-gradient(135deg,#b8902a,#f2d27a);color:#2a1c00;border-color:#f2d27a}
+#mabarModal.islamic .mbtn.cyan{background:linear-gradient(135deg,#0f7a5c,#18a67c);color:#f6efdc;border:1px solid #d4af37;box-shadow:0 8px 20px rgba(15,122,92,.4)}
+#mabarModal.islamic .mbtn.alt{background:rgba(246,239,220,.08);color:#f6efdc;border:1px solid rgba(212,175,55,.45)}
+#mabarModal.islamic .mbtn.red{background:linear-gradient(135deg,#8c1d2c,#c0394d);border-color:rgba(242,210,122,.5)}
+#mabarModal.islamic .mbtn.start-mabar{background:linear-gradient(135deg,#0f7a5c,#22c38e);border:2px solid #f2d27a;color:#fff}
+#mabarModal.islamic .mbtn.start-mabar:disabled{background:rgba(246,239,220,.08);color:#9db3a6;border-color:rgba(246,239,220,.15)}
+#mabarModal.islamic .mb-or{color:#e9d28a;letter-spacing:.4px;text-transform:none}
+#mabarModal.islamic .mb-or::before,#mabarModal.islamic .mb-or::after{background:linear-gradient(90deg,transparent,rgba(212,175,55,.6),transparent)}
+#mabarModal.islamic .room-code-display{background:linear-gradient(180deg,#f6efdc,#e8dcb8);border:2px solid #d4af37;border-radius:18px;padding:10px 12px;text-align:center;box-shadow:inset 0 0 0 3px #f6efdc,inset 0 0 0 4px rgba(184,144,42,.6)}
+#mabarModal.islamic .mb-rt{font-family:'Amiri',Georgia,serif;font-size:16px;font-weight:700;color:#0b4a3a}
+#mabarModal.islamic .room-code-big{color:#052a21;text-shadow:none;font-family:'Amiri',Georgia,serif;font-weight:700}
+#mabarModal.islamic .mb-role{color:#5b4a14!important}
+#mabarModal.islamic .mb-cp{display:flex;gap:8px}
+#mabarModal.islamic .mb-cp .mbtn{margin-top:6px;padding:8px;font-size:12.5px;flex:1;color:#0b4a3a;background:rgba(11,74,58,.08);border-color:rgba(11,74,58,.35)}
+#mabarModal.islamic .mb-count{color:#f2d27a;letter-spacing:.3px;text-transform:none}
+#mabarModal.islamic .room-players-list{background:rgba(0,0,0,.25);border:1px solid rgba(212,175,55,.25)}
+#mabarModal.islamic .room-player-item{display:flex;align-items:center;gap:10px;background:rgba(246,239,220,.07);border-left:4px solid #18a67c;border-radius:12px;padding:8px 10px;margin-bottom:6px}
+#mabarModal.islamic .room-player-item.self{border-left-color:#4ade80;background:rgba(74,222,128,.12)}
+#mabarModal.islamic .room-player-item.host{border-left-color:#f2d27a;background:rgba(212,175,55,.14)}
+#mabarModal.islamic .mb-av{flex:0 0 34px;height:34px;border-radius:50%;background:linear-gradient(135deg,#0f7a5c,#073a2e);border:1.5px solid #d4af37;color:#f2d27a;font:800 15px 'Segoe UI',Arial;display:flex;align-items:center;justify-content:center}
+#mabarModal.islamic .player-name{flex:1;min-width:0;display:flex;flex-direction:column;gap:1px;font-size:13px;color:#f6efdc}
+#mabarModal.islamic .player-name small{font-size:11px;color:#9fd4bd;min-height:13px}
+#mabarModal.islamic .mb-tag{font-size:10.5px;font-weight:800;color:#f2d27a;margin-left:6px}
+#mabarModal.islamic .room-host-badge{background:#d4af37;color:#2a1c00;border-radius:8px;padding:1px 6px;font-size:10.5px;font-weight:800;margin-left:6px}
+#mabarModal.islamic .player-actions{display:flex;gap:6px}
+#mabarModal.islamic .add-friend-mini.kick{background:#8c1d2c;border-color:#c0394d;color:#fff}
+#mabarModal.islamic .mb-empty{color:#9db3a6;text-align:center;padding:10px;font-size:12px}
+#mabarModal.islamic .room-status{color:#bff0d8;background:rgba(24,166,124,.14);border:1px solid rgba(24,166,124,.35)}
+.iconbtn.mabar-highlight,.tbtn.mabar-tbtn{background:linear-gradient(160deg,#18a67c,#073a2e)!important;border-color:#f2d27a!important;box-shadow:0 0 20px rgba(212,175,55,.55)!important}
