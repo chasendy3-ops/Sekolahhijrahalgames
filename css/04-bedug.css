@@ -1,0 +1,6 @@
+
+#bedugBtn{position:fixed;left:50%;bottom:150px;transform:translateX(-50%) scale(.9);z-index:60;display:none;align-items:center;gap:10px;padding:12px 22px;border-radius:18px;border:2px solid #ffd700;background:linear-gradient(135deg,#8b2e12,#c9561e);color:#fff;font:800 16px 'Segoe UI',Arial,sans-serif;letter-spacing:1px;box-shadow:0 8px 24px rgba(0,0,0,.55),0 0 20px rgba(255,170,40,.55);cursor:pointer;touch-action:manipulation;animation:bedugPulse 1.4s ease-in-out infinite}
+#bedugBtn.show{display:flex}
+#bedugBtn:active{transform:translateX(-50%) scale(.82);filter:brightness(1.2)}
+#bedugBtn small{display:block;font-size:10px;font-weight:600;opacity:.85;letter-spacing:.4px}
+@keyframes bedugPulse{0%,100%{box-shadow:0 8px 24px rgba(0,0,0,.55),0 0 14px rgba(255,170,40,.45)}50%{box-shadow:0 8px 24px rgba(0,0,0,.55),0 0 30px rgba(255,200,60,.95)}}
