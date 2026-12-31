@@ -1,0 +1,10 @@
+:root{--sk:url(../assets/img/gambar-3.jpg)}
+#mm:not(.tg)::before{content:'';position:absolute;left:-264px;top:0;width:2200px;height:941px;background:var(--sk) center/100% 100%;z-index:-1}
+#mm{box-shadow:none!important}
+#profilePage[data-theme=malam]{--bg:var(--sk) center/cover no-repeat;--a:#facc15;--p:linear-gradient(#0f4a2cf2,#06241af7)}
+#profilePage .pp-board{border-left:4px solid #4ade80;border-radius:28px 0 0 28px;box-shadow:-8px 0 30px #0008}
+#profilePage h2{background:#14532d;padding:6px 22px;border-radius:20px;border:2px solid #facc15}
+#profilePage .pp-stats>*,#profilePage .pp-id{background:#0b3a24!important;border:1px solid #4ade80;border-radius:14px!important}
+#profilePage #ppActs button,#profilePage #ppThemes button,#profilePage .pp-back{background:linear-gradient(#166534,#052e16);color:#fff;border:2px solid #4ade80;border-radius:18px}
+#ppPhoto{border:4px solid #facc15!important;border-radius:50%;overflow:hidden}
+@media(max-height:520px){#profilePage .pp-board{gap:8px;padding:10px 14px}#ppPhoto{width:90px!important}#profilePage .pp-name{font-size:19px}#profilePage .pp-id{padding:6px}}
