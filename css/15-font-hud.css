@@ -1,0 +1,8 @@
+
+body,button,input,select,textarea,.badge{font-family:'Fredoka','Segoe UI',system-ui,sans-serif!important}
+#hud .badge{background:linear-gradient(#fffaf0,#ffedc2)!important;color:#3b2a12!important;border:2px solid #f2b233!important;box-shadow:0 3px 0 #b97d12;font-size:13px;font-weight:600}
+#hud .badge.money{background:linear-gradient(#34b36b,#1f8a50)!important;color:#fff8d6!important;border-color:#ffe27a!important;box-shadow:0 3px 0 #11603a;font-size:15px}
+#missionBar{border:2px solid #ffd257!important;border-radius:18px!important;background:rgba(28,92,58,.92)!important;box-shadow:0 4px 0 rgba(0,0,0,.25)}
+.mbtn,.sbtn,#touchBtns button{min-height:46px;border-radius:18px;font-weight:600}
+.mbtn,.sbtn{box-shadow:0 4px 0 rgba(0,0,0,.28)}
+.mbtn:active,.sbtn:active{transform:translateY(3px);box-shadow:0 1px 0 rgba(0,0,0,.28)}
