@@ -1,0 +1,11 @@
+
+#shotBtn{display:none!important}
+body.menus-hidden .topbtns.topbtns>#shotBtn.iconbtn{display:flex!important;width:auto!important;padding:0 12px!important;border-radius:999px!important;font-size:12px!important;font-weight:700}
+#shotBar{position:fixed;z-index:60;left:50%;transform:translateX(-50%);top:150px;display:flex;gap:6px;padding:6px;border-radius:12px;background:rgba(6,35,31,.88);border:1px solid #e6b422;white-space:nowrap}
+#shotBar[hidden],#shotView[hidden]{display:none}
+#shotBar button,#shotView button,#shotDown{padding:10px 14px;border:0;border-radius:8px;background:#0f766e;color:#fff;font-size:13px;font-weight:700;cursor:pointer;text-decoration:none}
+#shotBar button.rec{background:#c81e1e}
+#shotView{position:fixed;inset:0;z-index:290;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:16px;background:rgba(0,0,0,.92)}
+#shotMedia{display:flex;justify-content:center;min-height:0}
+#shotMedia img,#shotMedia video{max-width:100%;max-height:70vh;border:2px solid #e6b422;border-radius:6px}
+#shotView .sv-row{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
