@@ -1,0 +1,28 @@
+
+body.riding #touchBtns, body.riding #joystick { display:none !important; }
+.bkbtn{position:fixed;z-index:70;display:none;align-items:center;justify-content:center;flex-direction:column;border-radius:50%;border:2px solid rgba(255,255,255,.55);color:#fff;font:800 13px 'Segoe UI',Arial,sans-serif;letter-spacing:.5px;text-align:center;line-height:1.1;touch-action:none;-webkit-user-select:none;user-select:none;box-shadow:0 6px 16px rgba(0,0,0,.5);cursor:pointer}
+body.riding .bkbtn{display:flex}
+.bkbtn span{font-size:26px;line-height:1}
+.bkbtn.on{filter:brightness(1.35);transform:scale(.93)}
+#bkLeft,#bkRight{width:88px;height:88px;background:rgba(20,60,90,.78);bottom:28px}
+#bkLeft{left:18px}#bkRight{left:116px}
+#bkBack{width:80px;height:80px;right:16px;bottom:20px;background:rgba(120,50,30,.82)}
+#bkFwd{width:84px;height:84px;right:14px;bottom:110px;background:rgba(20,110,60,.85)}
+#bkGas{width:84px;height:84px;right:14px;bottom:204px;background:linear-gradient(135deg,#e65100,#ffb300);color:#2a1500;border-color:#fff3c4}
+#bikeBtn{position:fixed;right:92px;bottom:24px;z-index:70;display:none;width:78px;height:78px;border-radius:50%;border:2px solid #ffd700;background:linear-gradient(135deg,#2e7d32,#66bb6a);color:#fff;font:800 13px 'Segoe UI',Arial,sans-serif;flex-direction:column;align-items:center;justify-content:center;gap:2px;box-shadow:0 6px 18px rgba(0,0,0,.55),0 0 18px rgba(120,230,120,.55);cursor:pointer;touch-action:manipulation;animation:bikePulse 1.4s ease-in-out infinite}
+#bikeBtn span{font-size:26px;line-height:1}
+#bikeBtn.show{display:flex}
+#bikeBtn.down{background:linear-gradient(135deg,#b23a12,#e57c3a);right:112px;bottom:20px}
+#bikeBtn:active{transform:scale(.92)}
+@keyframes bikePulse{0%,100%{box-shadow:0 6px 18px rgba(0,0,0,.55),0 0 10px rgba(120,230,120,.4)}50%{box-shadow:0 6px 18px rgba(0,0,0,.55),0 0 24px rgba(160,255,160,.95)}}
+@media (pointer:fine){#bikeBtn{right:24px;bottom:110px}#bikeBtn.down{right:112px;bottom:20px}}
+#bikeHud{position:fixed;left:50%;top:70px;transform:translateX(-50%);z-index:30;display:none;min-width:172px;padding:8px 16px 9px;border-radius:16px;background:linear-gradient(160deg,rgba(8,28,40,.8),rgba(4,14,22,.8));-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);color:#d9f7ff;font:700 11px 'Segoe UI',Arial,sans-serif;pointer-events:none;border:1px solid rgba(94,234,255,.45);box-shadow:0 8px 22px rgba(0,0,0,.45),0 0 18px rgba(34,211,238,.22) inset;text-align:center}
+#bikeHud .bkSpd{display:flex;align-items:baseline;justify-content:center;gap:5px}
+#bikeHud .bkSpd b{font-size:30px;line-height:1;color:#7ff0ff;text-shadow:0 0 12px rgba(34,211,238,.8);font-variant-numeric:tabular-nums;min-width:2ch;text-align:right}
+#bikeHud .bkSpd small{font-size:11px;color:#8fb8c6;letter-spacing:1px}
+#bikeHud .bkBar{height:5px;border-radius:4px;background:rgba(255,255,255,.12);margin:6px 0 5px;overflow:hidden}
+#bikeHud .bkBar i{display:block;height:100%;width:0;border-radius:4px;background:linear-gradient(90deg,#22d3ee,#a3e635);transition:width .12s,background .2s}
+#bikeHud .bkBar.hot i{background:linear-gradient(90deg,#fbbf24,#f97316)}
+#bikeHud .bkMeta{display:flex;justify-content:space-between;gap:12px;color:#9fc7d4;font-size:10.5px;letter-spacing:.5px}
+#bikeHud .bkMeta .lampOn{color:#fde68a}
+body.riding #bikeHud{display:none!important}
