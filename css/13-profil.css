@@ -1,0 +1,36 @@
+
+#mainBtns .pp-menu{order:2!important;grid-column:1/-1}
+#profilePage{position:fixed;inset:0;z-index:320;display:grid;grid-template-columns:minmax(0,1fr) clamp(180px,44%,420px);background:radial-gradient(ellipse at 25% 80%,#11634f,#06231f 70%);color:#f6efdc}
+#profilePage[hidden]{display:none}
+#profilePage .pp-stage{position:relative;min-width:0;min-height:0;overflow:hidden}
+#ppCanvas{position:absolute;inset:0;width:100%;height:100%}
+#profilePage .pp-back{position:absolute;z-index:1;top:calc(10px + env(safe-area-inset-top,0px));left:10px;padding:9px 14px;border:1px solid #e6b422;border-radius:8px;background:#06231f;color:#f6efdc;font-weight:700;cursor:pointer}
+#profilePage .pp-board{display:flex;flex-direction:column;align-items:center;gap:14px;min-height:0;overflow-y:auto;padding:22px 16px;text-align:center;background:linear-gradient(180deg,#0b3b33,#072a24);border-left:4px solid #e6b422}
+#profilePage h2{font-size:18px;color:#e6b422}
+#ppPhoto{width:min(100%,200px,32vh);aspect-ratio:1;font-size:64px}
+#profilePage .pp-name{font-size:24px;font-weight:800;overflow-wrap:anywhere}
+#profilePage .pp-id{width:100%;padding:12px;border-radius:8px;background:rgba(0,0,0,.3);font-size:12px;color:#a7c9bb}
+#profilePage .pp-id b{display:block;margin-top:4px;font-size:22px;letter-spacing:2px;color:#fff;user-select:all}
+#profilePage[data-theme=malam]{--bg:linear-gradient(#070b2e,#263a7a 70%,#0c3b34);--a:#ffd36b;--p:#101a45}
+#profilePage[data-theme=pagi]{--bg:linear-gradient(#5db7e8,#ffd9a8 70%,#7fbf6a);--a:#ffe08a;--p:#14506b}
+#profilePage[data-theme=neon]{--bg:linear-gradient(#050008,#25063f 70%,#02141c);--a:#3dfbd0;--p:#14061f}
+#profilePage{background:var(--bg)}
+#profilePage .pp-board{background:var(--p);border-color:var(--a)}
+#profilePage .pp-back,#ppPhoto{border-color:var(--a)}
+#profilePage h2,#profilePage h3{color:var(--a)}
+#profilePage h3{font-size:14px}
+#profilePage .pp-board>*{flex-shrink:0}
+#ppCanvas{touch-action:none;cursor:grab}
+#profilePage .pp-dock{position:absolute;left:6px;right:6px;bottom:calc(8px + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;gap:6px}
+#profilePage .pp-dock>div{display:flex;flex-wrap:wrap;justify-content:center;gap:5px}
+#profilePage .pp-dock button{padding:8px 9px;border:1px solid var(--a);border-radius:8px;background:rgba(0,0,0,.65);color:#fff;font-size:12px;cursor:pointer}
+#profilePage .pp-dock button[aria-pressed=true]{background:var(--a);color:#14100a;font-weight:700}
+#profilePage .pp-level,#profilePage .pp-stats,#profilePage .pp-badges{width:100%}
+#profilePage .pp-level span{font-weight:800;font-size:18px}
+#profilePage .pp-level i{display:block;height:10px;margin:5px 0;background:rgba(0,0,0,.45);border-radius:5px;overflow:hidden}
+#profilePage .pp-level em{display:block;height:100%;background:var(--a)}
+#profilePage .pp-stats,#profilePage .pp-badges{display:grid;grid-template-columns:repeat(auto-fit,minmax(68px,1fr));gap:6px}
+#profilePage .pp-stats div,#profilePage .pp-badges div{padding:8px 4px;border-radius:8px;background:rgba(255,255,255,.08);font-size:11px}
+#profilePage .pp-stats b{display:block;font-size:17px}
+#profilePage .pp-badges span{display:block;font-size:26px}
+#profilePage .pp-badges .lock{opacity:.35;filter:grayscale(1)}
