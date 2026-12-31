@@ -1,0 +1,12 @@
+
+#peranOpsi{display:flex;gap:10px;align-items:center;margin:10px 0;padding:12px;border:2px dashed #f4c567;border-radius:16px;font:600 14px Fredoka,sans-serif;color:#fff8e7}
+#peranOpsi input{width:24px;height:24px;accent-color:#19b5a5}
+#peranLayar{position:fixed;inset:0;z-index:99998;display:none;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:16px;overflow:auto;text-align:center;color:#fff8e7;background:radial-gradient(circle at 50% 30%,#2a7d7a,#27215a 55%,#120e2c);font-family:'Baloo 2',Fredoka,sans-serif}
+#peranLayar h2{font-size:clamp(20px,5vw,32px);color:#ffd98a;margin:0}
+#peranKartu{width:min(320px,86vw);padding:22px 16px;border:4px solid #f4c567;border-radius:160px 160px 24px 24px;background:linear-gradient(#fff8e7,#ffe3ad);color:#27215a;box-shadow:0 0 50px #f4c56788}
+#peranKartu i{display:block;font-size:68px;font-style:normal}#peranKartu b{display:block;font-size:clamp(22px,6vw,30px);line-height:1.2}
+#peranKartu.jadi{animation:jadi .7s cubic-bezier(.2,1.6,.4,1)}
+@keyframes jadi{from{transform:scale(.6) rotate(-6deg)}}
+#peranDaftar div{padding:4px 16px;margin:4px;border-radius:999px;background:#ffffff1c}
+#peranOk{padding:12px 34px;border:0;border-radius:999px;background:#ff8a3d;color:#fff;font:800 18px 'Baloo 2',sans-serif;visibility:hidden}
+#peranLencana{position:fixed;left:50%;top:6px;transform:translateX(-50%);z-index:25;display:none;padding:4px 14px;border-radius:999px;background:#27215a;border:2px solid #f4c567;color:#fff;font:600 12px Fredoka,sans-serif;pointer-events:none}
