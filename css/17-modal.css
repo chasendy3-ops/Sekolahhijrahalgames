@@ -1,0 +1,11 @@
+
+html body .modal{background:rgba(12,10,36,.72)!important;backdrop-filter:blur(8px)}
+html body .modal .modal-box,html body #quizBox,html body #adzanBox,html body #notifPanel,html body #chatBox,html body #gcPanel,html body #friendListBox,html body #izin{background:linear-gradient(170deg,#1f4e5f,#1b1f4a 55%,#2b1b47)!important;color:#fff8e7!important;border:2px solid #f4c567!important;border-radius:34px 34px 18px 18px!important;box-shadow:0 0 0 5px #0f766e66,0 24px 60px #000a!important;font-family:Fredoka,sans-serif!important}
+html body .modal .modal-box{animation:masuk .35s both}
+html body .modal-box h2,html body .modal-box h3{color:#ffd98a!important;text-align:center;border-bottom:2px dashed #f4c56766;padding-bottom:8px}
+html body .modal-box button,html body #quizBox button{border-radius:999px!important;min-height:42px;box-shadow:0 4px 0 #0005}
+html body .modal-box button:active,html body #quizBox button:active{transform:translateY(3px);box-shadow:none}
+html body #toast{background:#fff3dc!important;color:#2b2350!important;border:3px solid #19b5a5!important;border-radius:999px!important;font-weight:600}
+html body .iconbtn,html body .tbtn,html body #bookBtn{background:linear-gradient(160deg,#1f6f74,#27215a)!important;color:#fff!important;border:2px solid #f4c567!important;border-radius:50% 50% 16px 16px!important;box-shadow:0 5px 12px #0006!important}
+html body #joystick{width:150px!important;height:150px!important}
+#izin p,#izin b{color:#fff8e7}
