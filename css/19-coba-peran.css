@@ -1,0 +1,5 @@
+
+#cobaPeran{position:fixed;inset:0;z-index:99997;display:none;overflow:auto;padding:24px 14px;text-align:center;color:#fff8e7;background:radial-gradient(circle at 50% 0,#2a7d7a,#27215a 55%,#120e2c);font-family:'Baloo 2',Fredoka,sans-serif}
+#cobaPeran h2{color:#ffd98a;margin:0}
+#cobaPeran div{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;max-width:620px;margin:0 auto}
+#cobaPeran button{min-height:64px;padding:10px;border:3px solid #f4c567;border-radius:34px 34px 16px 16px;background:#fff3dc;color:#27215a;font:800 15px 'Baloo 2',Fredoka,sans-serif}
